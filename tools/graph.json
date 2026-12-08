@@ -67,15 +67,15 @@
    "id": "README.md",
    "name": "README",
    "group": "Root",
-   "words": 515,
-   "deg": 6
+   "words": 552,
+   "deg": 5
   },
   {
    "id": "SUBMIT.md",
    "name": "SUBMIT",
    "group": "Root",
-   "words": 326,
-   "deg": 3
+   "words": 191,
+   "deg": 1
   },
   {
    "id": "context/about-me.md",
@@ -96,7 +96,7 @@
    "name": "priorities",
    "group": "Context",
    "words": 236,
-   "deg": 5
+   "deg": 6
   },
   {
    "id": "context/voice-and-style.md",
@@ -123,21 +123,21 @@
    "id": "projects/wylth-reel/prompts-log.md",
    "name": "prompts-log",
    "group": "Projects",
-   "words": 688,
-   "deg": 7
+   "words": 1233,
+   "deg": 8
   },
   {
    "id": "projects/wylth-reel/script.md",
    "name": "script",
    "group": "Projects",
    "words": 875,
-   "deg": 11
+   "deg": 10
   },
   {
    "id": "projects/wylth-reel/status.md",
    "name": "status",
    "group": "Projects",
-   "words": 128,
+   "words": 117,
    "deg": 3
   },
   {
@@ -346,14 +346,6 @@
   },
   {
    "source": "SUBMIT.md",
-   "target": "README.md"
-  },
-  {
-   "source": "SUBMIT.md",
-   "target": "projects/wylth-reel/script.md"
-  },
-  {
-   "source": "SUBMIT.md",
    "target": "context/about-me.md"
   },
   {
@@ -395,6 +387,10 @@
   {
    "source": "projects/wylth-reel/prompts-log.md",
    "target": "context/decisions.md"
+  },
+  {
+   "source": "projects/wylth-reel/prompts-log.md",
+   "target": "context/priorities.md"
   },
   {
    "source": "projects/wylth-reel/prompts-log.md",

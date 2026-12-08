@@ -1,8 +1,16 @@
 # Prompt log
 
-Kept as the assignment asked. These are the prompts that actually drove the work, in
-order, lightly trimmed. The point of logging them is reproducibility: run these
-against this repo and you should land somewhere very close to the same output.
+Kept as the assignment asked.
+
+**What this file is, precisely:** the working prompts that drove the build, written
+out in full and in order. It is **not** a verbatim chat transcript. The real session
+was conversational — short instructions, corrections, a few dead ends — and a
+screenshot dump of that would be longer and less useful than this. What's below is
+the same work, stated as the instructions a person would need to reproduce it.
+
+If you want the one-line version: **research everything before building anything, and
+refuse to let an unsourced number into the output.** Those two rules produced most of
+the difference.
 
 ---
 
@@ -10,9 +18,9 @@ against this repo and you should land somewhere very close to the same output.
 
 > [The assignment email, pasted verbatim.]
 
-The first useful move was *not* writing anything. It was deciding what was unknown:
-what Wylth actually sells, how Nate Herk structures a brain, and what Kallaway's
-three hooks specifically are. All three got researched before a word was drafted.
+The first useful move was *not* writing. It was naming what was unknown: what Wylth
+actually sells, how Nate Herk structures a brain, and what Kallaway's three hooks
+specifically are. Nothing was drafted until all three were researched and cited.
 
 ## 1 — Research, before any building
 
@@ -36,10 +44,10 @@ three hooks specifically are. All three got researched before a word was drafted
 
 > Build the vault: `CLAUDE.md` as a router holding where things live and the house
 > rules — not the knowledge itself. `context/` for evergreen facts. `wiki/` with an
-> index, one page per subject, every page citing an S-number. `wiki/sources/sources.md`
-> as the ledger. `memory.md` for durable observations. Then four skills in
-> `.claude/skills/`: hook-forge, reel-writer, ingest, grill-me. Each skill encodes a
-> method as a checklist so output quality doesn't depend on my mood that day.
+> index, one page per subject, every page citing an S-number.
+> `wiki/sources/sources.md` as the ledger. `memory.md` for durable observations.
+> Then skills in `.claude/skills/`: each encodes a method as a checklist so output
+> quality doesn't depend on my mood that day.
 
 ## 4 — The hook (ran `.claude/skills/hook-forge`)
 
@@ -49,7 +57,7 @@ three hooks specifically are. All three got researched before a word was drafted
 > than ship and hope. Then write the lock-in beat and name which lever it pulls.
 
 → `MUTUAL FUND DISTRIBUTORS / 11 TABS BEFORE 11 AM`, "Eleven tabs. Not even eleven
-a.m.", tab pile. Gate passed. Lock-in lever: proof.
+a.m.", a growing tab pile. Gate passed. Lock-in lever: proof.
 
 ## 5 — The script (ran `.claude/skills/reel-writer`)
 
@@ -75,12 +83,73 @@ quoting it back as one would have been exactly the error being guarded against.
 > Draw the busiest frame of each scene at full size and look at them before committing
 > to a full render.
 
-That check caught five problems — a counter that never reached 11, a hook breaking to
-three lines, chips landing on top of the phone header, and the AUM figure above.
+That check caught five defects — a tab counter that never reached 11, a hook breaking
+to three lines, product chips covering the phone header, a card that read as an empty
+box, and the AUM figure above.
 
-## 8 — What was deliberately left to a human
+## 8 — Matching the AIOS structure properly
 
-The voiceover. See `context/decisions.md`.
+> The reference video sets up more than we built: a priorities file separate from
+> about-me, an `/audit` command that scores against the Four C's, a "level up" skill,
+> and a 3D visualisation of the knowledge graph. Add equivalents. Write them from the
+> Four C's framework directly — do not copy anyone's resource pack.
+
+→ `context/priorities.md`, plus the `audit`, `level-up` and `brain-map` skills and
+`tools/build_graph.py`. The map immediately found two orphaned skills, which is what
+it is for. Fixed by making the router point at exact skill paths.
+
+## 9 — Harness
+
+> Should this live only as a Claude Code folder, or also as a claude.ai Project?
+
+→ Claude Code folder is the base, because two copies drift and drift is the failure a
+second brain exists to prevent. If a Project is wanted, point it at the GitHub repo
+with the GitHub integration and sync, rather than uploading copies.
+
+## 10 — The audit, published as-is
+
+> Run the audit. Score honestly and do not round up.
+
+→ **14/20.** Context 4, Connections 3, Capabilities 5, Cadence 2. Connections is low
+because no live source is wired in yet; Cadence is low because a rhythm one day old
+has not been exercised. Both left visible on purpose. A dashboard that only shows
+green is a brochure.
+
+## 11 — Voiceover: deliberately not automated
+
+> Should the voiceover be mine or AI-generated?
+
+→ Mine. The role is AI *implementation*; showing judgement about where a human belongs
+in the loop is part of the answer, and a synthetic voice on a 40-second pitch reads as
+low-effort to a human reviewer. Recorded scene by scene against the timings in
+`script.md`.
+
+## 12 — Catching the export
+
+The first dubbed export came back at 478×850 and −25.3 LUFS — CapCut had downscaled it
+and the voice was about 11 dB quieter than Instagram expects.
+
+> Check whether the visuals were edited or just re-encoded. If they match the original
+> render, take the audio track alone and mux it onto the full-resolution master, then
+> normalise to −14 LUFS.
+
+Frame comparison at four timestamps confirmed the visuals were unchanged, so the audio
+moved onto the 1080×1920 master. No re-export needed.
+
+---
+
+## What I actually decided
+
+The prompts above are instructions. These were the judgement calls, and they are the
+part worth asking me about:
+
+1. **Level 2, not Level 5** — and being able to say what Level 3 would have cost.
+2. **A source ledger before a single line of script** — so no claim could drift in.
+3. **Dropping Wylth's own published AUM figure**, because it is a mockup, not a metric.
+4. **Writing the audit/level-up/brain-map skills from the framework** rather than
+   importing someone else's pack, so they are mine to defend.
+5. **Keeping a human in the loop for the voice**, then rescuing the resolution in
+   software rather than re-recording.
 
 ## Related
 
