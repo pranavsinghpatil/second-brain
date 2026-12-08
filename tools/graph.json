@@ -5,7 +5,7 @@
    "name": "audit",
    "group": "Capabilities",
    "words": 387,
-   "deg": 5
+   "deg": 6
   },
   {
    "id": ".claude/skills/brain-map/SKILL.md",
@@ -67,8 +67,8 @@
    "id": "README.md",
    "name": "README",
    "group": "Root",
-   "words": 552,
-   "deg": 5
+   "words": 963,
+   "deg": 8
   },
   {
    "id": "SUBMIT.md",
@@ -89,7 +89,7 @@
    "name": "decisions",
    "group": "Context",
    "words": 265,
-   "deg": 7
+   "deg": 8
   },
   {
    "id": "context/priorities.md",
@@ -124,14 +124,14 @@
    "name": "prompts-log",
    "group": "Projects",
    "words": 1233,
-   "deg": 8
+   "deg": 9
   },
   {
    "id": "projects/wylth-reel/script.md",
    "name": "script",
    "group": "Projects",
    "words": 875,
-   "deg": 10
+   "deg": 11
   },
   {
    "id": "projects/wylth-reel/status.md",
@@ -194,7 +194,7 @@
    "name": "index",
    "group": "Wiki",
    "words": 136,
-   "deg": 12
+   "deg": 11
   },
   {
    "id": "wiki/platforms/instagram-reels.md",
@@ -326,6 +326,10 @@
   },
   {
    "source": "README.md",
+   "target": ".claude/skills/audit/SKILL.md"
+  },
+  {
+   "source": "README.md",
    "target": "AGENTS.md"
   },
   {
@@ -334,11 +338,19 @@
   },
   {
    "source": "README.md",
+   "target": "context/decisions.md"
+  },
+  {
+   "source": "README.md",
    "target": "memory.md"
   },
   {
    "source": "README.md",
-   "target": "wiki/index.md"
+   "target": "projects/wylth-reel/prompts-log.md"
+  },
+  {
+   "source": "README.md",
+   "target": "projects/wylth-reel/script.md"
   },
   {
    "source": "README.md",
