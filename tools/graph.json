@@ -1,0 +1,564 @@
+{
+ "nodes": [
+  {
+   "id": ".claude/skills/audit/SKILL.md",
+   "name": "audit",
+   "group": "Capabilities",
+   "words": 387,
+   "deg": 5
+  },
+  {
+   "id": ".claude/skills/brain-map/SKILL.md",
+   "name": "brain-map",
+   "group": "Capabilities",
+   "words": 241,
+   "deg": 1
+  },
+  {
+   "id": ".claude/skills/grill-me/SKILL.md",
+   "name": "grill-me",
+   "group": "Capabilities",
+   "words": 220,
+   "deg": 1
+  },
+  {
+   "id": ".claude/skills/hook-forge/SKILL.md",
+   "name": "hook-forge",
+   "group": "Capabilities",
+   "words": 405,
+   "deg": 2
+  },
+  {
+   "id": ".claude/skills/ingest/SKILL.md",
+   "name": "ingest",
+   "group": "Capabilities",
+   "words": 275,
+   "deg": 5
+  },
+  {
+   "id": ".claude/skills/level-up/SKILL.md",
+   "name": "level-up",
+   "group": "Capabilities",
+   "words": 344,
+   "deg": 2
+  },
+  {
+   "id": ".claude/skills/reel-writer/SKILL.md",
+   "name": "reel-writer",
+   "group": "Capabilities",
+   "words": 399,
+   "deg": 3
+  },
+  {
+   "id": "AGENTS.md",
+   "name": "AGENTS",
+   "group": "Root",
+   "words": 63,
+   "deg": 2
+  },
+  {
+   "id": "CLAUDE.md",
+   "name": "CLAUDE",
+   "group": "Root",
+   "words": 566,
+   "deg": 20
+  },
+  {
+   "id": "README.md",
+   "name": "README",
+   "group": "Root",
+   "words": 515,
+   "deg": 6
+  },
+  {
+   "id": "SUBMIT.md",
+   "name": "SUBMIT",
+   "group": "Root",
+   "words": 326,
+   "deg": 3
+  },
+  {
+   "id": "context/about-me.md",
+   "name": "about-me",
+   "group": "Context",
+   "words": 227,
+   "deg": 6
+  },
+  {
+   "id": "context/decisions.md",
+   "name": "decisions",
+   "group": "Context",
+   "words": 265,
+   "deg": 7
+  },
+  {
+   "id": "context/priorities.md",
+   "name": "priorities",
+   "group": "Context",
+   "words": 236,
+   "deg": 5
+  },
+  {
+   "id": "context/voice-and-style.md",
+   "name": "voice-and-style",
+   "group": "Context",
+   "words": 166,
+   "deg": 4
+  },
+  {
+   "id": "memory.md",
+   "name": "memory",
+   "group": "Root",
+   "words": 117,
+   "deg": 7
+  },
+  {
+   "id": "projects/wylth-reel/brief.md",
+   "name": "brief",
+   "group": "Projects",
+   "words": 166,
+   "deg": 3
+  },
+  {
+   "id": "projects/wylth-reel/prompts-log.md",
+   "name": "prompts-log",
+   "group": "Projects",
+   "words": 688,
+   "deg": 7
+  },
+  {
+   "id": "projects/wylth-reel/script.md",
+   "name": "script",
+   "group": "Projects",
+   "words": 875,
+   "deg": 11
+  },
+  {
+   "id": "projects/wylth-reel/status.md",
+   "name": "status",
+   "group": "Projects",
+   "words": 128,
+   "deg": 3
+  },
+  {
+   "id": "wiki/audiences/mutual-fund-distributor-india.md",
+   "name": "mutual-fund-distributor-india",
+   "group": "Wiki",
+   "words": 389,
+   "deg": 5
+  },
+  {
+   "id": "wiki/companies/wylth.md",
+   "name": "wylth",
+   "group": "Wiki",
+   "words": 447,
+   "deg": 7
+  },
+  {
+   "id": "wiki/concepts/four-cs.md",
+   "name": "four-cs",
+   "group": "Wiki",
+   "words": 246,
+   "deg": 6
+  },
+  {
+   "id": "wiki/concepts/four-ss-of-a-hook.md",
+   "name": "four-ss-of-a-hook",
+   "group": "Wiki",
+   "words": 214,
+   "deg": 4
+  },
+  {
+   "id": "wiki/concepts/lock-in-zone.md",
+   "name": "lock-in-zone",
+   "group": "Wiki",
+   "words": 167,
+   "deg": 5
+  },
+  {
+   "id": "wiki/concepts/second-brain-five-levels.md",
+   "name": "second-brain-five-levels",
+   "group": "Wiki",
+   "words": 322,
+   "deg": 5
+  },
+  {
+   "id": "wiki/concepts/three-hook-method.md",
+   "name": "three-hook-method",
+   "group": "Wiki",
+   "words": 417,
+   "deg": 7
+  },
+  {
+   "id": "wiki/index.md",
+   "name": "index",
+   "group": "Wiki",
+   "words": 136,
+   "deg": 12
+  },
+  {
+   "id": "wiki/platforms/instagram-reels.md",
+   "name": "instagram-reels",
+   "group": "Wiki",
+   "words": 125,
+   "deg": 5
+  },
+  {
+   "id": "wiki/sources/sources.md",
+   "name": "sources",
+   "group": "Wiki",
+   "words": 570,
+   "deg": 15
+  }
+ ],
+ "links": [
+  {
+   "source": ".claude/skills/audit/SKILL.md",
+   "target": "CLAUDE.md"
+  },
+  {
+   "source": ".claude/skills/audit/SKILL.md",
+   "target": "context/about-me.md"
+  },
+  {
+   "source": ".claude/skills/audit/SKILL.md",
+   "target": "context/decisions.md"
+  },
+  {
+   "source": ".claude/skills/audit/SKILL.md",
+   "target": "context/priorities.md"
+  },
+  {
+   "source": ".claude/skills/audit/SKILL.md",
+   "target": "memory.md"
+  },
+  {
+   "source": ".claude/skills/hook-forge/SKILL.md",
+   "target": "wiki/concepts/three-hook-method.md"
+  },
+  {
+   "source": ".claude/skills/ingest/SKILL.md",
+   "target": "CLAUDE.md"
+  },
+  {
+   "source": ".claude/skills/ingest/SKILL.md",
+   "target": "context/about-me.md"
+  },
+  {
+   "source": ".claude/skills/ingest/SKILL.md",
+   "target": "context/decisions.md"
+  },
+  {
+   "source": ".claude/skills/ingest/SKILL.md",
+   "target": "wiki/index.md"
+  },
+  {
+   "source": ".claude/skills/ingest/SKILL.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": ".claude/skills/level-up/SKILL.md",
+   "target": "memory.md"
+  },
+  {
+   "source": ".claude/skills/reel-writer/SKILL.md",
+   "target": "wiki/platforms/instagram-reels.md"
+  },
+  {
+   "source": ".claude/skills/reel-writer/SKILL.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "AGENTS.md",
+   "target": "CLAUDE.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": ".claude/skills/brain-map/SKILL.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": ".claude/skills/grill-me/SKILL.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": ".claude/skills/hook-forge/SKILL.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": ".claude/skills/level-up/SKILL.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": ".claude/skills/reel-writer/SKILL.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": "context/about-me.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": "context/decisions.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": "context/priorities.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": "context/voice-and-style.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": "memory.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": "wiki/companies/wylth.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": "wiki/index.md"
+  },
+  {
+   "source": "CLAUDE.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "README.md",
+   "target": "AGENTS.md"
+  },
+  {
+   "source": "README.md",
+   "target": "CLAUDE.md"
+  },
+  {
+   "source": "README.md",
+   "target": "memory.md"
+  },
+  {
+   "source": "README.md",
+   "target": "wiki/index.md"
+  },
+  {
+   "source": "README.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "SUBMIT.md",
+   "target": "README.md"
+  },
+  {
+   "source": "SUBMIT.md",
+   "target": "projects/wylth-reel/script.md"
+  },
+  {
+   "source": "SUBMIT.md",
+   "target": "context/about-me.md"
+  },
+  {
+   "source": "context/about-me.md",
+   "target": "context/priorities.md"
+  },
+  {
+   "source": "context/about-me.md",
+   "target": "context/voice-and-style.md"
+  },
+  {
+   "source": "context/decisions.md",
+   "target": "wiki/concepts/second-brain-five-levels.md"
+  },
+  {
+   "source": "context/decisions.md",
+   "target": "projects/wylth-reel/script.md"
+  },
+  {
+   "source": "context/priorities.md",
+   "target": "projects/wylth-reel/status.md"
+  },
+  {
+   "source": "context/voice-and-style.md",
+   "target": "wiki/platforms/instagram-reels.md"
+  },
+  {
+   "source": "projects/wylth-reel/brief.md",
+   "target": "projects/wylth-reel/script.md"
+  },
+  {
+   "source": "projects/wylth-reel/brief.md",
+   "target": "context/decisions.md"
+  },
+  {
+   "source": "projects/wylth-reel/prompts-log.md",
+   "target": "CLAUDE.md"
+  },
+  {
+   "source": "projects/wylth-reel/prompts-log.md",
+   "target": "context/decisions.md"
+  },
+  {
+   "source": "projects/wylth-reel/prompts-log.md",
+   "target": "memory.md"
+  },
+  {
+   "source": "projects/wylth-reel/prompts-log.md",
+   "target": "projects/wylth-reel/script.md"
+  },
+  {
+   "source": "projects/wylth-reel/prompts-log.md",
+   "target": "wiki/audiences/mutual-fund-distributor-india.md"
+  },
+  {
+   "source": "projects/wylth-reel/prompts-log.md",
+   "target": "wiki/companies/wylth.md"
+  },
+  {
+   "source": "projects/wylth-reel/prompts-log.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "projects/wylth-reel/script.md",
+   "target": "context/voice-and-style.md"
+  },
+  {
+   "source": "projects/wylth-reel/script.md",
+   "target": "wiki/audiences/mutual-fund-distributor-india.md"
+  },
+  {
+   "source": "projects/wylth-reel/script.md",
+   "target": "wiki/companies/wylth.md"
+  },
+  {
+   "source": "projects/wylth-reel/script.md",
+   "target": "wiki/concepts/three-hook-method.md"
+  },
+  {
+   "source": "projects/wylth-reel/script.md",
+   "target": "wiki/platforms/instagram-reels.md"
+  },
+  {
+   "source": "projects/wylth-reel/script.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "projects/wylth-reel/status.md",
+   "target": "projects/wylth-reel/brief.md"
+  },
+  {
+   "source": "projects/wylth-reel/status.md",
+   "target": "projects/wylth-reel/script.md"
+  },
+  {
+   "source": "wiki/audiences/mutual-fund-distributor-india.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "wiki/audiences/mutual-fund-distributor-india.md",
+   "target": "wiki/companies/wylth.md"
+  },
+  {
+   "source": "wiki/companies/wylth.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "wiki/concepts/four-cs.md",
+   "target": "CLAUDE.md"
+  },
+  {
+   "source": "wiki/concepts/four-cs.md",
+   "target": "context/priorities.md"
+  },
+  {
+   "source": "wiki/concepts/four-cs.md",
+   "target": "memory.md"
+  },
+  {
+   "source": "wiki/concepts/four-cs.md",
+   "target": "wiki/concepts/second-brain-five-levels.md"
+  },
+  {
+   "source": "wiki/concepts/four-cs.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "wiki/concepts/four-ss-of-a-hook.md",
+   "target": "wiki/concepts/lock-in-zone.md"
+  },
+  {
+   "source": "wiki/concepts/four-ss-of-a-hook.md",
+   "target": "wiki/concepts/three-hook-method.md"
+  },
+  {
+   "source": "wiki/concepts/four-ss-of-a-hook.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "wiki/concepts/lock-in-zone.md",
+   "target": "wiki/concepts/three-hook-method.md"
+  },
+  {
+   "source": "wiki/concepts/lock-in-zone.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "wiki/concepts/lock-in-zone.md",
+   "target": "wiki/companies/wylth.md"
+  },
+  {
+   "source": "wiki/concepts/second-brain-five-levels.md",
+   "target": "CLAUDE.md"
+  },
+  {
+   "source": "wiki/concepts/second-brain-five-levels.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "wiki/concepts/three-hook-method.md",
+   "target": "wiki/platforms/instagram-reels.md"
+  },
+  {
+   "source": "wiki/concepts/three-hook-method.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "wiki/index.md",
+   "target": "wiki/audiences/mutual-fund-distributor-india.md"
+  },
+  {
+   "source": "wiki/index.md",
+   "target": "wiki/companies/wylth.md"
+  },
+  {
+   "source": "wiki/index.md",
+   "target": "wiki/concepts/four-cs.md"
+  },
+  {
+   "source": "wiki/index.md",
+   "target": "wiki/concepts/four-ss-of-a-hook.md"
+  },
+  {
+   "source": "wiki/index.md",
+   "target": "wiki/concepts/lock-in-zone.md"
+  },
+  {
+   "source": "wiki/index.md",
+   "target": "wiki/concepts/second-brain-five-levels.md"
+  },
+  {
+   "source": "wiki/index.md",
+   "target": "wiki/concepts/three-hook-method.md"
+  },
+  {
+   "source": "wiki/index.md",
+   "target": "wiki/platforms/instagram-reels.md"
+  },
+  {
+   "source": "wiki/index.md",
+   "target": "wiki/sources/sources.md"
+  },
+  {
+   "source": "wiki/sources/sources.md",
+   "target": "memory.md"
+  }
+ ]
+}
