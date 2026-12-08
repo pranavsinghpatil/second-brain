@@ -2,16 +2,7 @@
 
 Two deliverables: **the repo** and **the reel**.
 
-## 1. Record the voiceover
-
-- Open `assets/wylth-reel-40s-no-voiceover.mp4` in CapCut.
-- Record the **Voiceover** column of `projects/wylth-reel/script.md`, scene by scene,
-  matching the in-out times. Don't do it in one take.
-- Scenes 1-3 clipped and fast. Scene 4 onward, slow down and drop the pitch slightly.
-- Leave the half-second before the snapback silent.
-- Light background music under the VO, ducked. Export 1080x1920.
-
-## 2. Push the repo
+## 1. Push the repo
 
 If it isn't already pushed:
 
@@ -23,9 +14,9 @@ git commit -m "Second brain: router, wikis, source ledger, seven skills"
 gh repo create second-brain --public --source=. --push
 ```
 
-## 3. Reply to Sheetal
+## 2. Reply to Sheetal
 
-Attach the dubbed reel and link the repo:
+Attach `assets/wylth-reel-40s.mp4` and link the repo:
 
 > Hi Sheetal - the reel is attached, and here's the second brain it came out of:
 > github.com/pranavsinghpatil/second-brain
@@ -39,7 +30,7 @@ Attach the dubbed reel and link the repo:
 
 ## Before you send - check
 
-- [ ] Repo is **public**
-- [ ] Dubbed reel is 30-45s and the audio is clean
+- [x] Repo is **public**
+- [x] Reel is 40.5s, 1080x1920, audio normalised
 - [ ] `context/about-me.md` sounds like you - edit it, it's yours
 - [ ] You can explain the Level 2 decision and the 14/20 audit score out loud

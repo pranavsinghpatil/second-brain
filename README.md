@@ -70,9 +70,15 @@ skill enforces: score what is there, not what is intended.
 
 ## What it produced
 
-A 30–45 second reel on how Wylth changes a mutual fund distributor's day, opened
-with Kallaway's three aligned hooks. Script, claim ledger and prompt log in
-[`projects/wylth-reel/`](projects/wylth-reel/).
+**[`assets/wylth-reel-40s.mp4`](assets/wylth-reel-40s.mp4)** — a 40.5 second reel on
+how Wylth changes a mutual fund distributor's day, opened with Kallaway's three
+aligned hooks. 1080×1920, motion graphics, voiceover recorded live rather than
+synthesised.
+
+The shot-by-shot script, the claim ledger and the prompt log are in
+[`projects/wylth-reel/`](projects/wylth-reel/). Every claim in the reel traces to a
+line in [`wiki/sources/sources.md`](wiki/sources/sources.md); the one rhetorical
+figure is labelled illustrative inside the script.
 
 ---
 
